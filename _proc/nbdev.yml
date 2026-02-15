@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "myclaw"
+  site-url: "https://doyu.github.io/myclaw"
+  description: "OpenClaw'ish"
+  repo-branch: main
+  repo-url: "https://github.com/doyu/myclaw"
