@@ -5,4 +5,4 @@ d = { 'settings': { 'branch': 'main',
                 'doc_host': 'https://doyu.github.io',
                 'git_url': 'https://github.com/doyu/myclaw',
                 'lib_path': 'myclaw'},
-  'syms': {}}
+  'syms': {'myclaw.core': {'myclaw.core.foo': ('core.html#foo', 'myclaw/core.py')}}}

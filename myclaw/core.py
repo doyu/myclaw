@@ -5,5 +5,5 @@
 # %% auto #0
 __all__ = ['foo']
 
-# %% ../nbs/00_core.ipynb
+# %% ../nbs/00_core.ipynb #60644ba7
 def foo(): pass
